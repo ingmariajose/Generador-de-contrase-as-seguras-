@@ -1,2 +1,2 @@
-# Generador-de-contrase-as-seguras-
+# Generador-de-contraseñas-seguras-
 Proyecto académico en Python para generar contraseñas seguras 
