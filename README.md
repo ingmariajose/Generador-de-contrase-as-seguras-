@@ -56,4 +56,12 @@ Cybersecurity and Infrastructure Security Agency (CISA). (2024). *4 easy ways to
 
 National Institute of Standards and Technology (NIST). (2025). *Digital Identity Guidelines: Authentication and Authenticator Management (SP 800-63B-4).* https://pages.nist.gov/800-63-4/sp800-63b.html
 
+##  10. Videos de explicación del proyecto
+
+### Video 1 – Inicio del desarrollo (Paso 1)
+[Ver video 1](https://drive.google.com/file/d/1Yw-ECYmV1jayZpxjwlBxpoLyZEDKVtHl/view?usp=sharing)
+
+### Video 2 – Desarrollo y demostración (Paso 2)
+[Ver video 2](https://drive.google.com/file/d/1pz-_mzncXgz7vsO5maQcL_jKjdns6LIJ/view?usp=sharing)
+
 **Lógica de Programación  – Aprendizaje Autónomo 2**
