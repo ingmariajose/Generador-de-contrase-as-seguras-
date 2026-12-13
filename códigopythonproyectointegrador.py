@@ -1,3 +1,4 @@
+
 # =========================================================
 # PROYECTO INTEGRADOR
 # GENERADOR DE CONTRASEÑAS SEGURAS
@@ -130,13 +131,19 @@ def programa_principal():
 
             otra = input(
                 "\n¿Desea generar otra contraseña? (si/no): "
-            ).lower()
+            ).lower().strip()
 
-            if otra != "si":
+            if otra == "si":
+                print("\nVamos a generar otra contraseña.")
+
+            elif otra == "no":
                 continuar = False
                 print("\nGracias por utilizar el programa.")
                 print("Programa finalizado.")
 
+            else:
+                print("\nRespuesta no válida. Intente nuevamente.")
+        
         else:
             print("\nIntente seleccionar nuevamente los caracteres.")
 
