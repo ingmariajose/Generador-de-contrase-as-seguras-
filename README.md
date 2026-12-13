@@ -97,7 +97,7 @@ Durante el desarrollo del programa se utilizaron los siguientes elementos:
 
 ## 9. DIAGRAMAS DEL SISTEMA
 
-En la carpeta `Diagramas_Proyecto_Integrador` se encuentran los diagramas que representan el diseño y funcionamiento del sistema.
+Se encuentran los diagramas que representan el diseño y funcionamiento del sistema.
 
 Los diagramas incluidos son:
 
