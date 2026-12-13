@@ -144,6 +144,9 @@ Como posibles mejoras futuras se propone desarrollar una interfaz gráfica, ampl
 ## 14. PRESENTACIÓN DEL PROYECTO
 
 Este repositorio contiene los archivos correspondientes al Proyecto Integrador de la asignatura de Lógica de Programación, incluyendo el código fuente desarrollado en Python, los diagramas del sistema y la documentación del proyecto.
+## 15. ENLACE AL VIDEO DE DEMOSTRACIÓN
+
+https://drive.google.com/file/d/19zxv_RxW9vPuibHCHlpVmQ2SpmaXiyOK/view?usp=sharing
 
 **Nombre del proyecto:** El impacto de las nuevas tecnologías en la sociedad: desarrollo y proyección de soluciones informáticas.
 
